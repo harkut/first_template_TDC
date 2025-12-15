@@ -1,0 +1,135 @@
+\# Program start time:     UTC 2024.09.04 10:50:02.080
+\# Local time: +07 (UTC+07:00) 2024.09.04 17:50:02.080
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 08/27/2019 20:34 (sjfhw315) $
+\o Hierarchy:		/opt/cadence/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.6  (64-bit addresses)
+\# Command line:	/opt/cadence/IC618/tools/dfII/bin/64bit/virtuoso -nograph -log cds_log_temp
+\# Host name (type):	harkut (x86_64)
+\# Operating system:	Linux 5.10.0-30-amd64 #1 SMP Debian 5.10.218-1 (2024-06-01)
+\# Linux /etc/issue:	Debian GNU/Linux 11 \n \l
+\# X display name (WxH):	:95 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			RealVNC Ltd (VNC nograph server, PID 533026)
+\# Depth of Visual (Root):	16 (16)
+\# Number of Planes Used:	16
+\# X version:		11.0 (vendor release 3370)
+\# X resource pool:	base 0x800000, mask 0x3fffff (4194303), shift 0
+\# 			current id 0x0, current max 0x3ffffa (4194298)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        534 MB
+\# Available memory:	      2,744 MB
+\# System memory:	     16,842 MB
+\# Maximum memory size:	     16,554 MB
+\# Max mem available:	      2,990 MB
+\# Initial memory used:	        246 MB
+\#        process size:	      1,265 MB
+\# Thread usage limits (effective/default):	maxthreads 63268/63268 maxload 4.00/4.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		harkut
+\o Working Directory:	harkut:/home/harkut/sprj/pll/oa/TDC
+\# Process Id:		532904
+\o 
+\o COPYRIGHT (C) 1992-2019  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2019  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\# Available memory:          2,710 MB at UTC 2024.09.04 10:50:16.825
+\# Memory report: Maximum memory size now 3,070 MB at UTC 2024.09.04 10:50:16.825
+\# Thread usage report: 7 active threads, active load 1.00 at UTC 2024.09.04 10:50:16.825
+\# Memory report: using         360 MB, process size 1,489 MB at UTC 2024.09.04 10:50:16.825
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading ams.cxt 
+\o Loading cli.cxt 
+\o Loading cle.cxt 
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.03s.
+\w *WARNING* LIB dsn_std_digital from File /home/harkut/sprj/pll/oa/TDC/cds.lib Line 28 redefines
+\w LIB dsn_std_digital from the same file (defined earlier.)
+\w *WARNING* LIB dsn_digital from File /home/harkut/sprj/pll/oa/TDC/cds.lib Line 65 redefines
+\w LIB dsn_digital from the same file (defined earlier.)
+\w *WARNING* LIB dsn_analog from File /home/harkut/sprj/pll/oa/TDC/cds.lib Line 66 redefines
+\w LIB dsn_analog from the same file (defined earlier.)
+\p > 
+\a _treeSetOpcGUI(t)
+\r t
+\i include("sch_sym_tdc_gen.il")
+\t t
+\p > 
+\t generateSchematicSymbol
+\p > 
+\t 
+\p > 
+\i generateSchematicSymbol( 24 )
+\w *WARNING* LIB dsn_std_digital from File /home/harkut/sprj/pll/oa/TDC/cds.lib Line 28 redefines
+\w LIB dsn_std_digital from the same file (defined earlier.)
+\w *WARNING* LIB dsn_digital from File /home/harkut/sprj/pll/oa/TDC/cds.lib Line 65 redefines
+\w LIB dsn_digital from the same file (defined earlier.)
+\w *WARNING* LIB dsn_analog from File /home/harkut/sprj/pll/oa/TDC/cds.lib Line 66 redefines
+\w LIB dsn_analog from the same file (defined earlier.)
+\o INFO (TECH-150003): The technology database "basic" has been automatically
+\o updated from revision 226610(DM 0) to revision 227612(DM 3) in virtual memory.
+\o Loading schematic.cxt 
+\o Loading ddui.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading rte.cxt 
+\t t
+\p > 
+\i include("sch_sym_tdc_course_gen.il")
+\t t
+\p > 
+\o function generateSchematicSymbol redefined
+\t generateSchematicSymbol
+\p > 
+\t 
+\p > 
+\i generateSchematicSymbol( 48 )
+\t t
+\p > 
+\i include("sch_sym_tdc_tb_gen.il")
+\t t
+\p > 
+\t generateSchematicSymbolTB
+\p > 
+\t 
+\p > 
+\i generateSchematicSymbolTB( 24, 48)
+\t t
+\p > 
+\i include("sch_tdc_test_gen.il")
+\t t
+\p > 
+\t generateSchematic
+\p > 
+\t 
+\p > 
+\i generateSchematic( 24, 48 )
+\o INFO (TECH-150003): The technology database "analogLib" has been automatically
+\o updated from revision 226610(DM 0) to revision 227612(DM 3) in virtual memory.
+\o INFO (SCH-1170): Extracting "TDC_test schematic"
+\t t
+\p > 
+\i exit
+\o Loading ap.cxt 
+\# Memory report: on exit            460 MB, process size 1,548 MB at UTC 2024.09.04 10:50:18.273
+\# Memory report: peak usage         460 MB, process size 1,548 MB

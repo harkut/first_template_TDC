@@ -1,0 +1,104 @@
+
+
+DEFINE basic $CDSHOME/tools/dfII/etc/cdslib/basic
+DEFINE analogLib $CDSHOME/tools/dfII/etc/cdslib/artist/analogLib
+DEFINE tsmcN28 $SPRJ/tn28_general/iPDK_1.8V_5X2Y2Z/tsmcN28
+DEFINE lz_basic $SPRJ/tn28_general/oa/lz_basic
+DEFINE tn28_general $SPRJ/tn28_general/oa/tn28_master
+DEFINE tn28_digital $SPRJ/tn28_general/oa/tcbn28hpcplusbwp7t30p140hvt
+DEFINE tn28_cells $SPRJ/tn28_general/oa/tn28_cells
+DEFINE tpbn28v_140a $SPRJ/tn28_general/oa/tpbn28v_140a
+DEFINE tphn28hpcpgv18 $SPRJ/tn28_general/oa/tphn28hpcpgv18
+DEFINE tphn28hpcpgv18_5x2y2z $SPRJ/tn28_general/oa/tphn28hpcpgv18_5x2y2z
+DEFINE dsn_std_digital $SPRJ/tn28_general/oa/dsn_std_digital
+
+
+DEFINE dsn_analog $SPRJ/altay1_v3/oa/dsn_analog
+DEFINE dsn_digital $SPRJ/altay1_v3/oa/dsn_digital
+DEFINE dsn_DLL $SPRJ/altay1_v3/oa/dsn_DLL
+DEFINE dsn_LVDS $SPRJ/altay1_v3/oa/dsn_LVDS
+DEFINE dsn_LVDS_CLB $SPRJ/altay1_v3/oa/dsn_LVDS_CLB
+DEFINE dsn_PLL $SPRJ/altay1_v3/oa/dsn_PLL
+DEFINE ALTAY_NURM_ASIC_V2 $SPRJ/altay1_v3/oa/ALTAY_NURM_ASIC_V2
+
+#from altay1_uran
+DEFINE DMY_OD $SPRJ/altay1_uran/DMY_OD
+DEFINE DMY_MET $SPRJ/altay1_uran/DMY_MET
+DEFINE mc2_ip $SPRJ/altay1_uran/mc2_ip
+DEFINE dsn_std_digital $SPRJ/altay1_uran/dsn_std_digital
+# DEFINE tn28_digital $SPRJ/altay1_uran/reflibs/tn28_digital
+DEFINE tpbn28v_lzpads $SPRJ/altay1_v3/oa/tpbn28v_lzpads
+# DEFINE tn28_general $SPRJ/altay1_uran/reflibs/tn28_general
+DEFINE nacc_top $SPRJ/altay1_v3/oa/nacc_top
+# AMS TB
+DEFINE altay1_v3_ams_tb $SPRJ/altay1_v3/oa/altay1_v3_ams_tb
+DEFINE cds_basic $SPRJ/altay1_uran/reflibs/cds_basic
+DEFINE altay_v3_nacc_top $SPRJ/altay1_v3/oa/altay_v3_nacc_top
+DEFINE NURM_ASIC_V2 $SPRJ/altay1_v3/oa/NURM_ASIC_V2
+DEFINE DMY_OD_V3 $SPRJ/altay1_v3/oa/DMY_OD_V3
+DEFINE DMY_MET_V3 $SPRJ/altay1_v3/oa/DMY_MET_V3
+DEFINE nacc_v3_gds $SPRJ/altay1_v3/oa/nacc_v3_gds
+
+
+DEFINE FIR_tests $SPRJ/pll/oa/FIR_tests
+DEFINE FILTER $SPRJ/pll/oa/FILTER
+
+DEFINE PFD $SPRJ/pll/oa/PFD
+DEFINE PFD_tests $SPRJ/pll/oa/PFD_tests
+
+DEFINE test_exampla $SPRJ/pll/oa/custom_hip_tn28/oa/test_exampla
+
+DEFINE VCO $SPRJ/pll/oa/VCO
+DEFINE VCO_tests $SPRJ/pll/oa/VCO_tests
+
+DEFINE FREQDIV $SPRJ/pll/oa/FREQDIV
+DEFINE FREQDIV_tests $SPRJ/pll/oa/FREQDIV_tests
+
+DEFINE TDC_tests $SPRJ/pll/oa/TDC_tests
+
+DEFINE ALIASING_FILTER $SPRJ/pll/oa/ALIASING_FILTER
+
+DEFINE IIR_FILTER_tests $SPRJ/pll/oa/IIR_FILTER_tests
+DEFINE IIR_FILTER $SPRJ/pll/oa/IIR_FILTER
+
+DEFINE anton_tn28_general $SPRJ/pll/oa/anton_tn28_general
+DEFINE dsn_digital $SPRJ/pll/oa/dsn_digital
+DEFINE dsn_analog $SPRJ/pll/oa/dsn_analog
+
+DEFINE PLL $SPRJ/pll/oa/PLL
+DEFINE PLL_tests $SPRJ/pll/oa/PLL_tests
+
+DEFINE PLL_v0#2e1 $SPRJ/pll/oa/PLL_v0#2e1
+DEFINE PLL_tests_v0#2e1 $SPRJ/pll/oa/PLL_tests_v0#2e1
+
+DEFINE IIR_FILTER_v0 $SPRJ/pll/oa/IIR_FILTER_v0
+DEFINE IIR_FILTER_tests_v0 $SPRJ/pll/oa/IIR_FILTER_tests_v0
+
+
+
+DEFINE dsn_PLL_tests $SPRJ/pll/oa/dsn_PLL_tests
+DEFINE dsn_PLL_cp $SPRJ/pll/oa/dsn_PLL_cp
+DEFINE VCO_ams $SPRJ/pll/oa/VCO_ams
+DEFINE VCO_ams_tests $SPRJ/pll/oa/VCO_ams_tests
+DEFINE RS_Q $SPRJ/pll/oa/RS_Q
+DEFINE dsn_VCO_V4_tests $SPRJ/pll/oa/dsn_VCO_V4_tests
+DEFINE dsn_sysc_to_ams_VCO_V4 $SPRJ/pll/oa/dsn_sysc_to_ams_VCO_V4
+DEFINE dsn_VCO_V5_tests $SPRJ/pll/oa/dsn_VCO_V5_tests
+DEFINE dsn_PLL_PFD_QP_RR_V4_tests $SPRJ/pll/oa/dsn_PLL_PFD_QP_RR_V4_tests
+DEFINE test_spice_models /home/harkut/sprj/pll/oa/test_spice_models
+#Removed by ddDeleteObj: DEFINE TDC_sand /home/harkut/sprj/pll/oa/TDC_sand
+DEFINE TDC_tests_sand /home/harkut/sprj/pll/oa/TDC_tests_sand
+
+
+# TDC.
+DEFINE TDC /home/harkut/sprj/pll/oa/TDC
+
+# sum_gen.
+DEFINE sum_gen /home/harkut/sprj/sum_gen
+DEFINE TDC_sand_1 /home/harkut/sprj/pll/oa/TDC_sand_1
+#Removed by ddDeleteObj: DEFINE IIR_1_ORD /home/harkut/sprj/pll/oa/IIR_1_ORD
+#Removed by ddDeleteObj: DEFINE IIR_1_ORD_tests /home/harkut/sprj/pll/oa/IIR_1_ORD_tests
+DEFINE IIR_ORD_1_tests /home/harkut/sprj/pll/oa/IIR_ORD_1_tests
+DEFINE IIR_ORD_1 /home/harkut/sprj/pll/oa/IIR_ORD_1
+#Removed by ddDeleteObj: DEFINE TDC_course /home/harkut/sprj/pll/oa/TDC_course
+#Removed by ddDeleteObj: DEFINE TDC_course_tests /home/harkut/sprj/pll/oa/TDC_course_tests

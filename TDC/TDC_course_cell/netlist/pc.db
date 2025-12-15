@@ -1,0 +1,13 @@
+--pcdbVlog file, Rev:1.0
+
+--TIMESTAMP: 1724746615
+
+#CELL
+* DFCND1BWP7T30P140HVT *
+dffac_0
+
+#CELL
+* INVD20BWP7T30P140HVT *
+inv_0_0
+inv_0_1
+

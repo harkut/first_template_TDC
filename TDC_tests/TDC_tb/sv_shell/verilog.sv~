@@ -1,0 +1,10 @@
+module FIR_tb(C, D, CLR, Y)
+  (* const integer foreign = "SystemC"; *);
+  
+  output                           C;
+  output                           D;
+  output                           CLR;
+  input signed [31:0]              Y;               
+
+  
+endmodule

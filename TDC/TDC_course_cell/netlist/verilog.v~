@@ -1,0 +1,6 @@
+//Verilog HDL for "TDC", "TDC_course_cell" "netlist"
+
+
+module TDC_course_cell ( );
+
+endmodule

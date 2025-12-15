@@ -1,0 +1,77 @@
+proc tdc_delay_cell {} {
+  # Create folder TDC.
+  set dirname {TDC_delay_cell}
+  file mkdir $dirname
+  append dirname {/netlist}
+  file mkdir $dirname
+  # Create verilog.v TDC.
+  set genfile [open $dirname/verilog.v w]
+  # Ports.
+  set ports {(REF_IN, DIV_IN, CLRN, REF_OUT, DIV_OUT, Q_F, VDD, VSS);}
+  # Module initialization.
+  set dirname {TDC_delay_cell}
+  puts $genfile module\ $dirname\ $ports\n
+  # Ports input.
+  puts $genfile input\ REF_IN,\ DIV_IN,\ CLRN\;
+  # Ports output.
+  puts $genfile output\ REF_OUT,\ DIV_OUT,\ Q_F\;
+  # Ports inout.
+  puts $genfile inout\ VDD,\ VSS\;
+  # Wires.
+  puts $genfile wire\ q\;
+  puts $genfile wire\ qn\;
+  puts $genfile wire\ q_f\;
+  puts $genfile wire\ div_out_td\;
+  # Netlist.
+  # Delay t1.
+  puts -nonewline $genfile \n
+  puts -nonewline $genfile INVT1\ inv_t1
+  puts -nonewline $genfile \(\n
+  puts $genfile .I\(DIV_IN\),
+  puts $genfile .ZN\(DIV_OUT\),
+  puts $genfile .VDD(VDD),
+  puts $genfile .VSS(VSS))\;
+  # Delay t2.
+  puts -nonewline $genfile \n
+  puts -nonewline $genfile INVT2\ inv_t2
+  puts -nonewline $genfile \(\n
+  puts $genfile .I\(REF_IN\),
+  puts $genfile .ZN\(REF_OUT\),
+  puts $genfile .VDD(VDD),
+  puts $genfile .VSS(VSS))\;
+  # Delay td.
+  puts -nonewline $genfile \n
+  puts -nonewline $genfile INVTD\ inv_td
+  puts -nonewline $genfile \(\n
+  puts $genfile .I\(DIV_OUT\),
+  puts $genfile .ZN\(div_out_td\),
+  puts $genfile .VDD(VDD),
+  puts $genfile .VSS(VSS))\;
+  # XOR.
+  puts -nonewline $genfile \n
+  puts -nonewline $genfile CKXOR2D0BWP7T30P140HVT\ xor_0
+  puts -nonewline $genfile \(\n
+  puts $genfile .A1\(div_out_td\),
+  puts $genfile .A2\(q\),
+  puts $genfile .Z\(q_f\),
+  puts $genfile .VDD(VDD),
+  puts $genfile .VSS(VSS))\;
+  # DEFF.
+  puts -nonewline $genfile \n
+  puts -nonewline $genfile DETFF\ detff_0
+  puts -nonewline $genfile \(\n
+  puts $genfile .D\(DIV_OUT\),
+  puts $genfile .CP\(REF_OUT\),
+  puts $genfile .CDN\(CLRN\),
+  puts $genfile .Q\(q\),
+  puts $genfile .QN\(qn\),
+  puts $genfile .VDD(VDD),
+  puts $genfile .VSS(VSS))\;
+
+  puts -nonewline $genfile \n
+  puts $genfile assign\ Q_F\ \=\ q_f\;
+
+  # End module.
+  puts $genfile \nendmodule
+  close $genfile
+}

@@ -1,0 +1,14 @@
+saveStartTime ""
+restartFlag (nil)
+compileVAAsVAMS (nil)
+saveTimeInterval ""
+snapshotPrefix ""
+runOpts "Batch (normal)"
+cleanSnapShot (nil)
+saveTimes ""
+enableAMSDflex (nil)
+saveStopTime ""
+snapshot ""
+runElabOnly (t nil)
+runCompOnly (t nil)
+runSimOnly (t)

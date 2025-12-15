@@ -1,0 +1,22 @@
+--pcdbVlog file, Rev:1.0
+
+#CELL
+* DETFF *
+detff_0
+
+#CELL
+* INVT1 *
+inv_t1
+
+#CELL
+* INVT2 *
+inv_t2
+
+#CELL
+* INVTD *
+inv_td
+
+#CELL
+* CKXOR2D0BWP7T30P140HVT *
+xor_0
+

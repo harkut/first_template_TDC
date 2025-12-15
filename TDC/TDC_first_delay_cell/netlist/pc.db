@@ -1,0 +1,22 @@
+--pcdbVlog file, Rev:1.0
+
+#CELL
+* DETFF *
+detff_0
+
+#CELL
+* MUX21T1 *
+mux_21_t1
+
+#CELL
+* MUX21T2 *
+mux_21_t2
+
+#CELL
+* CKXOR2D0BWP7T30P140HVT *
+xor_0
+
+#CELL
+* INV_d_line *
+inv_d
+

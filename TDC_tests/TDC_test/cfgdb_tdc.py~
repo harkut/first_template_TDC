@@ -1,0 +1,37 @@
+#!/usr/bin/python3
+#coding: utf-8
+
+import os
+import sys
+import json
+
+##############################################################################
+# Здесь параметры
+##############################################################################
+
+ck_freq = 10 #[MHz]
+ck_period = 1e6 / ck_freq #[ps]
+
+test = {
+  "ck_period":ck_period,
+  "ck_duty":ck_period/2,
+  "conf_num":80,
+  "min_delay":0,
+  "max_delay":0,
+  "min_period":2,
+  "max_period":2,
+  "min_duty_cycle":1,
+  "max_duty_cycle":1,
+  "min_count":1,
+  "max_count":1,
+  # "chance_up":50,
+  # "chance_down":50
+}
+
+cfgdb = {"test":test}
+
+##############################################################################
+# Здесь печать
+##############################################################################
+if __name__ == "__main__":
+  print (json.dumps(cfgdb,indent=2))
